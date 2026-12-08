@@ -62,6 +62,8 @@ Features include recruitment workflows, job applications, candidate matching, au
 
 **Stack:** Node.js, Express, TypeScript, Next.js, PostgreSQL, Prisma and Socket.IO.
 
+**Status:** In development | Private source code
+
 [View Technical Case Study](https://github.com/Guilherme-Bisof/connectu-case-study)
 
 ### R1 Motos | Commercial Management System
